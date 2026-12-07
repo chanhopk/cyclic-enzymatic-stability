@@ -1,0 +1,77 @@
+{
+ "HIT12_repaired": {
+  "name": "7D_ordered_22_reversible_HIT12",
+  "repaired_shift_of_S1_0": "99/10000",
+  "relative_shift": 0.00016123778501628665,
+  "same_class_after_repair": true,
+  "Stot": "127019/2000",
+  "Etot": [
+   "5799/5000",
+   "28249/5000"
+  ],
+  "J1_max_re_upper": -0.024387998565190652,
+  "J1_strictly_Hurwitz_certified": true,
+  "J2_max_re_upper": -0.02395741827876756,
+  "J2_strictly_Hurwitz_certified": true,
+  "det_I_plus_M": "[-8.899784189609339378854620 +/- 4.79e-25]",
+  "det_I_plus_M_negative_certified": true,
+  "charpoly_at_-1": "[8.89978418960934 +/- 6.24e-16]",
+  "IVT_bracket_[-X,-1]_certified": 8,
+  "real_eigenvalue_below_-1_enclosure": [
+   -6.167096494608134,
+   -6.167096494608134
+  ],
+  "real_eigenvalue_below_-1_value": "[-6.1670964946081337229 +/- 2.67e-20]",
+  "spectral_radius_M": "[6.16709649460813372287334600623 +/- 2.62e-30]",
+  "spectral_radius_gt_1_certified": true,
+  "spectral_radius_gt_1_from_real_eig_certified": true
+ },
+ "11D_repaired": {
+  "name": "11D_222_ordered_idx0",
+  "repaired_shift_of_S1_0": "-6663837173428693967897850165193/24521321143631777493576900102879874482129120",
+  "relative_shift": -6.027689637741979e-12,
+  "same_class_after_repair": true,
+  "Stot": "257585517665019488854227715800753733/933794401262138923509186742232480",
+  "Etot": [
+   "2158085/862381",
+   "2891329/922758",
+   "185481/90656"
+  ],
+  "J1_max_re_upper": -0.00396581512196278,
+  "J1_strictly_Hurwitz_certified": true,
+  "J2_max_re_upper": -0.0004938255335935224,
+  "J2_strictly_Hurwitz_certified": true,
+  "det_I_plus_M": "[-30.10018749883536783849878 +/- 3.98e-24]",
+  "det_I_plus_M_negative_certified": true,
+  "charpoly_at_-1": "[30.1001874988354 +/- 3.22e-14]",
+  "IVT_bracket_[-X,-1]_certified": 16,
+  "real_eigenvalue_below_-1_enclosure": [
+   -9.06346600954033,
+   -9.06346600954033
+  ],
+  "real_eigenvalue_below_-1_value": "[-9.0634660095403285524 +/- 3.58e-21]",
+  "spectral_radius_M": "[9.06346600954032855240356264461 +/- 4.34e-30]",
+  "spectral_radius_gt_1_certified": true,
+  "spectral_radius_gt_1_from_real_eig_certified": true
+ },
+ "idx37_true_Pstar_vertices": {
+  "n_vertices_P": 36,
+  "nearest_vertex_dist_w1": 4.2186532045462855e-12,
+  "nearest_vertex_dist_w2": 8.103295812134093e-11,
+  "vertex_idx": [
+   4,
+   33
+  ],
+  "w1_min_entry_lower_bound": 0.08578761044973947,
+  "w2_min_entry_lower_bound": 0.008696518749588449,
+  "J1_max_re_upper": -0.037034047384472794,
+  "J1_strictly_Hurwitz_certified": true,
+  "J2_max_re_upper": -0.004222387116634507,
+  "J2_strictly_Hurwitz_certified": true,
+  "det_I_plus_M": "[-1.4108646203960649678 +/- 3.80e-20]",
+  "det_I_plus_M_negative_certified": true,
+  "charpoly(-1)>0_and_charpoly(-5)<0_certified": true,
+  "real_eigenvalue_below_-1": "[-2.4143647696159164119 +/- 3.74e-20]"
+ },
+ "elapsed_s": 0.1
+}

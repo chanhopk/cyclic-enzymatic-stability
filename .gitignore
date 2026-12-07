@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+._*
+# Outputs of paper1/make_figures.py
+paper1/fig*.pdf
+paper1/qa_previews/

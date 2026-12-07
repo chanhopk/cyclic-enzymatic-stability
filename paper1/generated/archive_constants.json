@@ -1,0 +1,26 @@
+{
+  "description": "Frozen display constants consumed by scripts/export_paper1_values.py that are not stored in a search/*/data JSON file. Each value is cross-checked by the export script or by a replay check as noted in 'provenance'.",
+  "companion_slow_factor": "8",
+  "slow_secant_m3_diagnostic": "0.34657",
+  "three_step_passivity_difference": "-8214503175689160789616346303133357769019035891/2500000000000000000000000000000000",
+  "half_polytope_inputs": {
+    "a": "1",
+    "b": "1",
+    "c": ["2", "1", "3", "1"],
+    "flux": "1",
+    "E": ["1", "1"]
+  },
+  "slow_explicit_t2_counts": {
+    "weak": 87,
+    "general": 14,
+    "total": 101,
+    "benchmark": 200
+  },
+  "provenance": {
+    "companion_slow_factor": "Slow-limit catalytic factor from the companion study: for two slow arms with catalytic rates (c, d) and (C, D), a negative second Hurwitz minor of the slow cubic exists iff cC < dD or 8c < d or 8C < D. Exported as \\PoneSlowFactor and \\PoneSlowSmallRatioThreshold = 1/8.",
+    "slow_secant_m3_diagnostic": "cos^5(pi/5) to five digits (m = 3 single-arm limiting secant diagnostic, numerical). The export script checks it against cos^5(pi/5); the --full replay Check 25 (search/critic_wave9_10/c8_slow222_threshold_and_persistence.py) re-runs the numerical threshold probe.",
+    "three_step_passivity_difference": "Exact rational k = 3 passivity difference; the export script checks it against search/universal_ring/data/k3_abab_rhp_results.json (k3.off_eq_diff_sq), and search/critic_wave9_10/c2_arcs_and_slow.py recomputes it exactly.",
+    "half_polytope_inputs": "Rates a = b, catalytic constants c, flux v*, and free enzymes E* of the substrate-rich half-polytope certificate whose vertex data are stored in search/critic_wave9_10/data/c6_gas_certs.json (halfpoly_subrich).",
+    "slow_explicit_t2_counts": "Explicit sufficient-condition coverage of the 200 slow-limit benchmarks; independently re-verified in exact rational arithmetic by replay Check 23 (T2-T1-slow-benchmark-coverage)."
+  }
+}

@@ -1,0 +1,237 @@
+{
+ "stored_P_audits": [
+  {
+   "name": "gw_obstruct_CaseB_Stot36",
+   "n_vertices": 8,
+   "P_symmetric": true,
+   "P_posdef_exact": true,
+   "all_vertex_LMI_negdef_exact": true,
+   "min_vertex_minor_float": 1.5667957830352908e-12,
+   "stored_minors_match_mine": true,
+   "min_E_over_vertices": [
+    "1325420476/35792209",
+    "67798793/1050834"
+   ],
+   "Stot": "36",
+   "Etot": [
+    "2613940000/35792209",
+    "105628817/1050834"
+   ],
+   "a": [
+    "7576453/156250",
+    "401552009/1250000",
+    "2852488893/10000000",
+    "11033757/2500000"
+   ],
+   "b": [
+    "1233/5000",
+    "1233/5000",
+    "9/50",
+    "18/101"
+   ],
+   "c": [
+    "137/5000",
+    "137/5000",
+    "1/50",
+    "2/101"
+   ]
+  },
+  {
+   "name": "ordered_22_CaseB_b0",
+   "n_vertices": 8,
+   "P_symmetric": true,
+   "P_posdef_exact": true,
+   "all_vertex_LMI_negdef_exact": true,
+   "min_vertex_minor_float": 0.3433400134288816,
+   "stored_minors_match_mine": true,
+   "min_E_over_vertices": [
+    "1/2",
+    "1/2"
+   ],
+   "Stot": "1/2",
+   "Etot": [
+    "1",
+    "1"
+   ],
+   "a": [
+    "1",
+    "2",
+    "3/2",
+    "1"
+   ],
+   "b": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "c": [
+    "3",
+    "1",
+    "2",
+    "1"
+   ]
+  },
+  {
+   "name": "ordered_22_SubRich_absorbing_Kabs",
+   "n_vertices": 36,
+   "P_symmetric": true,
+   "P_posdef_exact": true,
+   "all_vertex_LMI_negdef_exact": true,
+   "min_vertex_minor_float": 1.8255988359691903e-07,
+   "stored_minors_match_mine": true,
+   "min_E_over_vertices": [
+    "7/10",
+    "7/10"
+   ],
+   "Stot": "3",
+   "Etot": [
+    "1",
+    "1"
+   ],
+   "a": [
+    "1/4",
+    "1/4",
+    "1/4",
+    "1/4"
+   ],
+   "b": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "c": [
+    "2",
+    "1",
+    "3",
+    "1"
+   ]
+  }
+ ],
+ "halfpoly_subrich": {
+  "x_star": [
+   "3/2",
+   "2",
+   "4/3",
+   "2",
+   "1/2",
+   "1",
+   "1/3",
+   "1",
+   "1",
+   "1"
+  ],
+  "f_at_xstar_zero": true,
+  "totals": [
+   "29/3",
+   "5/2",
+   "7/3"
+  ],
+  "totals_match_stored": true,
+  "stored_Stot": "29/3",
+  "stored_Etot": [
+   "5/2",
+   "7/3"
+  ],
+  "n_vertices_P": 36,
+  "all_w_strictly_positive": true,
+  "min_w_entry": "1/6",
+  "max_Re_eig_vertex_J": -0.19784266115666738,
+  "mean_Lyapunov_Q_worst_eig": 3.9980072993734033,
+  "cutting_plane_margin": 0.12813627652005238,
+  "cutting_plane_t": 0.22346972331490392,
+  "rational_denominator_used": 1000,
+  "Q_exact_posdef": true,
+  "all_36_vertex_LMIs_negdef_exact": true,
+  "Q": [
+   [
+    "519/763",
+    "93/419",
+    "22/537",
+    "361/964",
+    "97/402",
+    "0",
+    "152/805"
+   ],
+   [
+    "93/419",
+    "101/160",
+    "25/204",
+    "260/557",
+    "258/973",
+    "161/982",
+    "199/862"
+   ],
+   [
+    "22/537",
+    "25/204",
+    "621/992",
+    "-13/820",
+    "31/194",
+    "4/13",
+    "107/573"
+   ],
+   [
+    "361/964",
+    "260/557",
+    "-13/820",
+    "1",
+    "247/404",
+    "26/997",
+    "159/974"
+   ],
+   [
+    "97/402",
+    "258/973",
+    "31/194",
+    "247/404",
+    "1",
+    "105/977",
+    "-76/535"
+   ],
+   [
+    "0",
+    "161/982",
+    "4/13",
+    "26/997",
+    "105/977",
+    "1",
+    "277/542"
+   ],
+   [
+    "152/805",
+    "199/862",
+    "107/573",
+    "159/974",
+    "-76/535",
+    "277/542",
+    "191/237"
+   ]
+  ],
+  "Q_minors_float": [
+   0.6802096985583224,
+   0.3801174443551088,
+   0.22891025325576952,
+   0.12882679389233065,
+   0.07372809671181547,
+   0.06072850013639762,
+   0.020259942439396283
+  ],
+  "min_vertex_minor_float": 0.10464382952778521,
+  "ode_check": {
+   "trajectories": 12,
+   "monotone_violations": 0
+  }
+ },
+ "markov_stress": {
+  "tested_pairs": 2000,
+  "n_param_sets": 200,
+  "max_Lambda": 0.9932706278618988,
+  "min_Lambda": 0.022034302272569556,
+  "max_violation_Vdot_bound": -8.975075699658743e-11,
+  "max_violation_V_le_Pi_D0": -1.2838285624539384e-07
+ },
+ "poincare_sup_ratio": 1.3534799101057895,
+ "elapsed_s": 2.8
+}

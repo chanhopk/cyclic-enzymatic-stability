@@ -1,0 +1,1 @@
+{"lemma": "SC1", "rlo": "1/3", "rhi": "3", "mode": "b", "chart": "A", "polys": ["c1"], "degs": [[3, 2, 2, 0, 2, 2, 2]], "types": ["c", "c", "c", "c", "u", "u", "u"], "nodes": 13, "leaves": 7, "zero_leaves": 4, "exact_replay": "OK", "tree": "S0,S1,S2,L0,L0,S2,L0,L0,S2,L0,S1,L0,L0,"}

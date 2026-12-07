@@ -1,0 +1,23 @@
+Standalone Single-Pass 24/24 Replay and Figure Environment
+==========================================================
+OS: macOS-27.2.1-arm64-arm-64bit-Mach-O
+Machine: arm64
+Python: 3.13.15 (main, Sep  1 2026, 14:05:45) [Clang 22.1.3 ]
+python-flint: 0.9.0
+mpmath: 1.3.0
+sympy: 1.14.0
+numpy: 2.5.5
+scipy: 1.18.1
+matplotlib: 3.11.2
+flint.__version__: 0.9.0
+Tectonic: 0.17.0 (optional; Fig. 1 TikZ only)
+pdftoppm: Poppler (optional; Fig. 1 PNG preview only)
+
+Provenance:
+- single_pass_isolated_zip: uninterrupted single execution of
+  `env -u PYTHONPATH OPENBLAS_NUM_THREADS=2 PYTHON=/path/to/python bash scripts/reproduce_paper1.sh`
+  inside a fresh isolated /tmp extraction of cyclic-enzymatic-stability-v1.0.0.zip
+  (24/24 PASS in 238s, zero tree mutations, 424/424 values.tex macros byte-identical).
+- figures_isolated_zip: `python3 -B paper1/make_figures.py` (Figs. 1-4) and
+  `python3 -B paper1/make_figures.py --matplotlib-only` (Figs. 2-4), each exit 0 in a fresh
+  isolated /tmp extraction; the four PDFs are byte-identical to the manuscript build.

@@ -1,0 +1,29 @@
+{
+  "timestamp_utc": "2026-12-05T06:43:07.085480+00:00",
+  "project": "002-cyclic-dual-phosphorylation-hopf",
+  "track": "universal-ring-hurwitz",
+  "command": "python3 -B search/universal_ring/verify_factorization.py && python3 -B search/universal_ring/prove_k1_k2_and_slow.py && python3 -B search/universal_ring/certify_k3_abab_and_rhp.py",
+  "seed": 20261205,
+  "git_commit": "af57c9f",
+  "python": "3.13.15",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "question": "Does the off-equilibrium Hurwitz factorization and stability theorem lift to arbitrary-dimension cyclic contiguous-arc phosphorylation rings (k_1,...,k_m), and where does catalytic ordering break?",
+  "inputs": {},
+  "input_key": "db10cc1e095e8162",
+  "claims": [
+    "T2: Universal off-equilibrium transfer factorization lam*det(lam*I - J_red) = prod L_j - prod N_j and unconditional a_{2n-1}(x) > 0 for all contiguous-arc rings (k_1,...,k_m), plus uniqueness of positive equilibrium",
+    "T2: Universal off-equilibrium Hurwitz theorem for all contiguous-arc rings with k_j in {1,2} and c_{j,1} >= c_{j,2} (arbitrary dimension 2n-1)",
+    "T2: Exact slow-limit factorization for arbitrary (k_1,...,k_m) and sharp 2+2+...+2 single-arm threshold cos^{2m-1}(pi/(2m-1)) with (1/2,2,2) and (8/25,1000,1000) instability certificates",
+    "T2: Exact k=3 ordered breakdown witnesses (off-eq, equilibrium-realizable, and unstable ordered (3,2) and (3,3) equilibria)",
+    "T2: Non-contiguous A-B-A-B factorization breakdown (at c1=0) and Routh instability witnesses (eq c1<c3 and off-eq c1>c3, c2>c4)",
+    "T0: (2,1) minimal oscillatory ring (max 2 RHP in 10k draws) and (2,2,2) 4-complex-RHP double-Hopf regime verified in 80-digit mpmath"
+  ],
+  "status": "active",
+  "summary": {
+    "tiers": "T2 exact SymPy/Routh proofs & witnesses + T0 80-digit mpmath probes",
+    "universal_theorem": "Proved globally off-equilibrium Hurwitz for ALL (k_1,...,k_m) with k_j in {1,2} and c_{j,1} >= c_{j,2}",
+    "sharp_boundary": "k=2 is sharp: ordered k=3 breaks |L3|>|N3| and destabilizes (3,2) & (3,3)",
+    "slow_2_family": "rho_crit(m) = cos^{2m-1}(pi/(2m-1)); prod(rho_j)>=1 insufficient for m>=3",
+    "report": "projects/002-cyclic-dual-phosphorylation-hopf/proofs/STAGE5_UNIVERSAL_RING_THEOREM.md"
+  }
+}

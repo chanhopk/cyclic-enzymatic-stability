@@ -1,0 +1,128 @@
+{
+  "k1_k2": {
+    "k1_diff_terms": 10,
+    "k1_face_terms": 6,
+    "k2_hurwitz_terms": {
+      "a1": 8,
+      "a2": 20,
+      "a3": 13,
+      "a4": 2,
+      "H2": 92,
+      "H3": 533
+    },
+    "k2_hurwitz_face_terms": {
+      "a1": 5,
+      "a2": 8,
+      "a3": 5,
+      "a4": 1,
+      "H2": 25,
+      "H3": 65
+    },
+    "k2_C2_terms": 22,
+    "k2_C0_terms": 53,
+    "k2_rem_terms": 690,
+    "k2_rem_face_terms": 69
+  },
+  "slow_factorization": [
+    {
+      "partition": [
+        2,
+        1
+      ],
+      "dim": 2,
+      "exact_identity": true,
+      "elapsed_s": 0.012
+    },
+    {
+      "partition": [
+        2,
+        2
+      ],
+      "dim": 3,
+      "exact_identity": true,
+      "elapsed_s": 0.019
+    },
+    {
+      "partition": [
+        2,
+        1,
+        1
+      ],
+      "dim": 3,
+      "exact_identity": true,
+      "elapsed_s": 0.02
+    },
+    {
+      "partition": [
+        2,
+        2,
+        2
+      ],
+      "dim": 5,
+      "exact_identity": true,
+      "elapsed_s": 44.896
+    },
+    {
+      "partition": [
+        3,
+        1
+      ],
+      "dim": 3,
+      "exact_identity": true,
+      "elapsed_s": 0.183
+    }
+  ],
+  "slow_222": {
+    "prod_gt1_unbalanced": {
+      "rhos": [
+        "1/2",
+        "2",
+        "2"
+      ],
+      "routh_signs": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "top_roots": [
+        [
+          1.731156058740799e-05,
+          -0.004064247854956233
+        ],
+        [
+          1.731156058740799e-05,
+          0.004064247854956233
+        ]
+      ]
+    },
+    "below_cos5": {
+      "rhos": [
+        "8/25",
+        "1000",
+        "1000"
+      ],
+      "routh_signs": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "top_roots": [
+        [
+          0.005160775893732994,
+          -0.23606027511909228
+        ],
+        [
+          0.005160775893732994,
+          0.23606027511909228
+        ]
+      ]
+    }
+  },
+  "elapsed_s": 47.711
+}

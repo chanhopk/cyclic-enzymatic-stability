@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-12-07T04:14:41.392267+00:00",
+  "project": "002-cyclic-dual-phosphorylation-hopf",
+  "track": "algebraic",
+  "command": "python3 -B proofs/algebraic/contiguous_criticality_replay.py",
+  "seed": null,
+  "git_commit": "e9b0c69",
+  "python": "3.13.15",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "question": null,
+  "inputs": {},
+  "input_key": "9be37ae8188d4d8a",
+  "claims": [],
+  "status": "active",
+  "summary": {
+    "spectral_manifest_sha256": "322279f0167eb42fb3386156c1f807118cceac0e8b66ecaf9d2412f1c25f8d49",
+    "physical_chart": "S2,S3,S4,S5,C1,C2,C3,C4,C5",
+    "eigenvector_convention": "Unit Euclidean right eigenvector in physical retained chart",
+    "omega": "[1.048313305677674607117503, 1.048313305677674607117504]",
+    "k": "[1.417116136504511607829857, 1.417116136504511607829858]",
+    "slope": "[0.175921377963276735558301, 0.175921377963276735558302]",
+    "physical_l1": "[-797.211551982666452970134124, -797.211551982666452970134123]",
+    "pairing_modulus": "[152.282814594853345, 152.282814594853346]",
+    "eigenvector_puncture_one_based": 1
+  }
+}

@@ -1,0 +1,85 @@
+% Paper 1, Figure 1: enzyme-sharing architectures. 156 mm wide, include at natural size.
+% Build with make_figures.py (checks the frozen records, fixes SOURCE_DATE_EPOCH=0).
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{amsmath}
+\input{lab-crn.tex}
+\usetikzlibrary{bending}
+\definecolor{labGray}{HTML}{767676}
+
+\tikzset{
+  % Completed catalytic conversion drawn along the ring. Colour and dash pattern are redundant.
+  conv/.style={draw=#1, line width=1.25pt,
+    -{Stealth[length=2.5mm,width=2.0mm,flex']}},
+  armA/.style={conv=labBlue},
+  armB/.style={conv=labVermilion, dash pattern=on 3.4pt off 1.8pt},
+  armTwo/.style={conv=labGreen, dash pattern=on 3.4pt off 1.8pt},
+  armOmit/.style={conv=labGray, dash pattern=on 1.25pt off 1.75pt},
+  armLast/.style={conv=labVermilion, dash pattern=on 5pt off 1.5pt on 1.25pt off 1.5pt},
+  state/.style={circle, draw=labInk, fill=white, line width=0.9pt,
+    minimum size=3.2mm, inner sep=0pt},
+  lbl/.style={font=\small, text=labInk, inner sep=0.5pt},
+  tag/.style={font=\small\bfseries, text=labInk, anchor=north west, inner sep=0pt},
+}
+
+% \ringedge{centre}{radius}{start angle}{end angle}{angular gap}{style}
+\newcommand{\ringedge}[6]{%
+  \draw[#6] ($(#1)+({#3-#5}:#2)$)
+    arc[start angle={#3-#5}, end angle={#4+#5}, radius=#2];}
+
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=1mm]
+\useasboundingbox (0,-1) rectangle (156,106);
+
+% ---------------- (a) contiguous arcs ----------------
+\node[tag] at (1,105) {(a)};
+\coordinate (A) at (45,77);
+\ringedge{A}{21mm}{90}{30}{6.2}{armA}
+\ringedge{A}{21mm}{30}{-30}{6.2}{armA}
+\ringedge{A}{21mm}{-30}{-90}{6.2}{armTwo}
+\ringedge{A}{21mm}{-90}{-150}{6.2}{armOmit}
+\ringedge{A}{21mm}{-150}{-210}{6.2}{armOmit}
+\ringedge{A}{21mm}{-210}{-270}{6.2}{armLast}
+\foreach \ang in {90,30,-30,-90,-150,-210} {\node[state] at ($(A)+(\ang:21mm)$) {};}
+\foreach \ang/\name in {90/$S_1$, 30/$S_2$, -30/$S_3$, -150/$\cdots$, -210/$S_n$}
+  {\node[lbl] at ($(A)+(\ang:25.8mm)$) {\name};}
+\foreach \ang/\name in {60/$E_1$, 0/$E_1$, -60/$E_2$, 120/$E_m$}
+  {\node[lbl] at ($(A)+(\ang:15.2mm)$) {\name};}
+
+\node[lbl, anchor=west] at (88,94) {\bfseries Contiguous enzyme arcs};
+\node[lbl, anchor=west] at (88,85) {$(k_1,\ldots,k_m)$ steps per arc};
+\node[lbl, anchor=west] at (88,76) {$k_j\leq 2$,\quad $c_{j,1}\geq c_{j,2}$};
+\node[lbl, anchor=west] at (88,71.3) {on every two-step arc};
+\node[lbl, anchor=west, text=labBlue] at (88,61) {\bfseries Hurwitz at every positive state};
+
+\draw[labGray!45, line width=0.6pt] (1,51.5) -- (155,51.5);
+
+% ---------------- (b) the two boundaries ----------------
+\node[tag] at (1,49) {(b)};
+
+\coordinate (L) at (40,29.5);
+\ringedge{L}{14.5mm}{90}{18}{9}{armA}
+\ringedge{L}{14.5mm}{18}{-54}{9}{armA}
+\ringedge{L}{14.5mm}{-54}{-126}{9}{armA}
+\ringedge{L}{14.5mm}{-126}{-198}{9}{armB}
+\ringedge{L}{14.5mm}{-198}{-270}{9}{armB}
+\foreach \ang in {90,18,-54,-126,-198} {\node[state] at ($(L)+(\ang:14.5mm)$) {};}
+\foreach \ang/\name in {54/A, -18/A, -90/A, -162/B, -234/B}
+  {\node[lbl] at ($(L)+(\ang:8.6mm)$) {\name};}
+
+\coordinate (R) at (116,29.5);
+\ringedge{R}{14.5mm}{90}{0}{9}{armA}
+\ringedge{R}{14.5mm}{0}{-90}{9}{armB}
+\ringedge{R}{14.5mm}{-90}{-180}{9}{armA}
+\ringedge{R}{14.5mm}{-180}{-270}{9}{armB}
+\foreach \ang in {90,0,-90,-180} {\node[state] at ($(R)+(\ang:14.5mm)$) {};}
+\foreach \ang/\name in {45/A, -45/B, -135/A, -225/B}
+  {\node[lbl] at ($(R)+(\ang:8.6mm)$) {\name};}
+
+\node[lbl] at (40,10.6) {\bfseries Ordered $\boldsymbol{(3,2)}$};
+\node[lbl] at (40,5.8) {Modulus domination fails};
+\node[lbl] at (40,1.6) {Hopf crossing};
+\node[lbl] at (116,10.6) {\bfseries Interleaved A--B--A--B};
+\node[lbl] at (116,5.8) {Arc factorization fails};
+\node[lbl] at (116,1.6) {Off-equilibrium instability};
+\end{tikzpicture}
+\end{document}

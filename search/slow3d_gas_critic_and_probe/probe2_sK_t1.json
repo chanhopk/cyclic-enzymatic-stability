@@ -1,0 +1,223 @@
+[
+  {
+    "label": "general_k6",
+    "status": "LP_OK_BUT_CERT_FAIL",
+    "ok_arb": true,
+    "lb": 0.0015756425585369358,
+    "slices": 9,
+    "W": [
+      "1497/9332",
+      "3599/5859",
+      "27987/9887",
+      "3365/8527"
+    ]
+  },
+  {
+    "label": "general_k12",
+    "status": "NO_CONSTANT_W_IN_PRODUCT_SET",
+    "ok_arb": false,
+    "lb": -3.029466084979518e-08,
+    "slices": 35,
+    "W": [
+      "212/7547",
+      "1664/9701",
+      "817/224",
+      "793/5181"
+    ]
+  },
+  {
+    "label": "general_k17",
+    "status": "LP_OK_BUT_CERT_FAIL",
+    "ok_arb": true,
+    "lb": 0.015526518071798745,
+    "slices": 7,
+    "W": [
+      "9777/4435",
+      "6131/8488",
+      "5117/9697",
+      "3004/5507"
+    ]
+  },
+  {
+    "label": "general_k25",
+    "status": "LP_OK_BUT_CERT_FAIL",
+    "ok_arb": true,
+    "lb": 0.004326387896668063,
+    "slices": 1,
+    "W": [
+      "1563/1484",
+      "6527/6934",
+      "1543/1548",
+      "4526/4487"
+    ]
+  },
+  {
+    "label": "general_k29",
+    "status": "LP_OK_BUT_CERT_FAIL",
+    "ok_arb": true,
+    "lb": 0.0006103657079046532,
+    "slices": 5,
+    "W": [
+      "765/3266",
+      "4668/5935",
+      "7127/2988",
+      "5881/9900"
+    ]
+  },
+  {
+    "label": "general_k39",
+    "status": "LP_OK_BUT_CERT_FAIL",
+    "ok_arb": true,
+    "lb": 0.014337337838385783,
+    "slices": 9,
+    "W": [
+      "47/291",
+      "21/34",
+      "25409/8996",
+      "2595/6547"
+    ]
+  },
+  {
+    "label": "general_k44",
+    "status": "NO_CONSTANT_W_IN_PRODUCT_SET",
+    "ok_arb": true,
+    "lb": 0.0673082550278763,
+    "slices": 7,
+    "W": [
+      "4088/3705",
+      "5771/5658",
+      "51/62",
+      "10195/9672"
+    ]
+  },
+  {
+    "label": "general_k47",
+    "status": "NO_CONSTANT_W_IN_PRODUCT_SET",
+    "ok_arb": true,
+    "lb": 0.15468010490720105,
+    "slices": 5,
+    "W": [
+      "4089/3580",
+      "11254/9189",
+      "437/1000",
+      "9314/7787"
+    ]
+  },
+  {
+    "label": "general_k50",
+    "status": "NO_CONSTANT_W_IN_PRODUCT_SET",
+    "ok_arb": true,
+    "lb": 0.007131704260234878,
+    "slices": 15,
+    "W": [
+      "4537/9506",
+      "11338/8235",
+      "3353/2916",
+      "9338/9375"
+    ]
+  },
+  {
+    "label": "general_k56",
+    "status": "LP_OK_BUT_CERT_FAIL",
+    "ok_arb": true,
+    "lb": 0.008133901970926291,
+    "slices": 5,
+    "W": [
+      "10614/7283",
+      "9697/9948",
+      "1278/1657",
+      "5749/7217"
+    ]
+  },
+  {
+    "label": "general_k65",
+    "status": "LP_OK_BUT_CERT_FAIL",
+    "ok_arb": true,
+    "lb": 0.006616602047096836,
+    "slices": 11,
+    "W": [
+      "806/1359",
+      "611/999",
+      "14647/7367",
+      "1021/1265"
+    ]
+  },
+  {
+    "label": "general_k75",
+    "status": "NO_CONSTANT_W_IN_PRODUCT_SET",
+    "ok_arb": true,
+    "lb": 0.000902172015822069,
+    "slices": 21,
+    "W": [
+      "12111/9715",
+      "11271/9277",
+      "1593/6295",
+      "10220/7951"
+    ]
+  },
+  {
+    "label": "general_k78",
+    "status": "NO_CONSTANT_W_IN_PRODUCT_SET",
+    "ok_arb": true,
+    "lb": 0.0013008797650068404,
+    "slices": 19,
+    "W": [
+      "475/764",
+      "14159/8811",
+      "3885/3929",
+      "5447/6961"
+    ]
+  },
+  {
+    "label": "general_k82",
+    "status": "NO_CONSTANT_W_IN_PRODUCT_SET",
+    "ok_arb": false,
+    "lb": -5.588066351942117e-06,
+    "slices": 33,
+    "W": [
+      "6474/9319",
+      "10287/8893",
+      "15047/8371",
+      "3347/9535"
+    ]
+  },
+  {
+    "label": "general_k87",
+    "status": "LP_OK_BUT_CERT_FAIL",
+    "ok_arb": true,
+    "lb": 0.0022511168464589026,
+    "slices": 5,
+    "W": [
+      "449/8311",
+      "8317/5263",
+      "21508/9301",
+      "246/4619"
+    ]
+  },
+  {
+    "label": "general_k90",
+    "status": "NO_CONSTANT_W_IN_PRODUCT_SET",
+    "ok_arb": true,
+    "lb": 0.004862487375653004,
+    "slices": 9,
+    "W": [
+      "13205/5632",
+      "4403/7181",
+      "2398/9547",
+      "5243/6628"
+    ]
+  },
+  {
+    "label": "general_k94",
+    "status": "NO_CONSTANT_W_IN_PRODUCT_SET",
+    "ok_arb": true,
+    "lb": 0.016970122596470398,
+    "slices": 7,
+    "W": [
+      "2770/2881",
+      "6261/6032",
+      "6430/9193",
+      "6745/5184"
+    ]
+  }
+]

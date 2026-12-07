@@ -1,0 +1,25 @@
+{
+  "timestamp_utc": "2026-12-02T17:30:42.399853+00:00",
+  "project": "002-cyclic-dual-phosphorylation-hopf",
+  "track": "algebraic",
+  "command": "python3 -B proofs/algebraic/first_order_boundary_replay.py",
+  "seed": null,
+  "git_commit": "1bfa399",
+  "python": "3.13.15",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "summary": {
+    "r0": [
+      "0.284720593900204665593263",
+      "0.284720593900204665593264"
+    ],
+    "z0": [
+      "0.761828088026716277981273",
+      "0.761828088026716277981274"
+    ],
+    "first_order_coefficient": [
+      "0.245261250583170461882671",
+      "0.245261250583170461882672"
+    ],
+    "verification": "exact chart increment, alpha derivative, subresultant and rational enclosures"
+  }
+}

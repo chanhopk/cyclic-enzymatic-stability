@@ -1,0 +1,95 @@
+% Shared Lab TikZ library for chemical reaction networks, signaling motifs, and reduction schematics.
+% Usage in paper/figsrc/fig1a_network.tex:
+%   \documentclass[tikz,border=1pt]{standalone}
+%   \input{lab-crn.tex}
+%   \begin{document}
+%   \begin{tikzpicture} ... \end{tikzpicture}
+%   \end{document}
+% Compiles cleanly with tectonic and pdflatex (Computer Modern fonts match SIAM & Springer classes).
+
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds,shapes.geometric}
+
+% Okabe-Ito colorblind-safe & grayscale-distinguishable palette (matches figure_style.py)
+\definecolor{labBlue}{HTML}{0072B2}
+\definecolor{labVermilion}{HTML}{D55E00}
+\definecolor{labGreen}{HTML}{009E73}
+\definecolor{labAmber}{HTML}{E69F00}
+\definecolor{labPurple}{HTML}{CC79A7}
+\definecolor{labSky}{HTML}{56B4E9}
+\definecolor{labInk}{HTML}{1A1A1A}
+\definecolor{labMuted}{HTML}{666666}
+\definecolor{labBlueTint}{HTML}{EEF6FB}
+\definecolor{labVermilionTint}{HTML}{FDF3EC}
+
+\tikzset{
+  >=Straight Barb,
+  % Species box (substrate / state variable)
+  species/.style={
+    draw=labInk, fill=white, rounded corners=2.5pt,
+    line width=0.85pt, minimum width=10mm, minimum height=6.2mm,
+    inner sep=1.8pt, font=\small\bfseries, text=labInk, align=center
+  },
+  % Intermediate enzyme-substrate complex
+  complex/.style={
+    draw=#1, fill=white, rounded corners=2.5pt,
+    line width=0.85pt, minimum width=8mm, minimum height=5.4mm,
+    inner sep=1.5pt, font=\footnotesize\bfseries, text=#1, align=center
+  },
+  complex/.default=labBlue,
+  % Free enzyme badge
+  enzyme/.style={
+    circle, draw=#1, fill=#1!10, line width=0.8pt,
+    minimum size=6.2mm, inner sep=1pt, font=\small\bfseries, text=#1
+  },
+  enzyme/.default=labBlue,
+  % Region / module background box
+  modulebox/.style={
+    draw=#1, dashed, line width=0.65pt, fill=#1!7,
+    rounded corners=4pt, inner sep=4pt
+  },
+  modulebox/.default=labBlue,
+  % Catalytic irreversible arrow
+  catarrow/.style={
+    -{Stealth[length=4.6pt,width=4.0pt]}, line width=1.1pt, draw=#1, shorten >=1.8pt, shorten <=1.6pt
+  },
+  catarrow/.default=labBlue,
+  % Reversible parallel half-arrow (chemical harpoon pair)
+  revhalf/.style={
+    -{Straight Barb[left,length=3.4pt,width=4.6pt,line width=0.75pt]}, line width=0.75pt, draw=#1, shorten >=1.6pt, shorten <=1.6pt
+  },
+  revhalf/.default=labBlue,
+  % Dashed enzyme-to-complex binding connector
+  enzlink/.style={draw=#1, line width=0.55pt, dash pattern=on 1.6pt off 1.2pt},
+  enzlink/.default=labBlue,
+  % Edge label style
+  ratelabel/.style={font=\scriptsize, text=labInk, inner sep=0.8pt},
+  catlabel/.style={font=\scriptsize, text=#1, inner sep=0.8pt},
+  catlabel/.default=labBlue,
+}
+
+% Half-separation between parallel harpoon shafts & label offset from centerline
+\newcommand{\labharpgap}{1.8pt}
+\newcommand{\lablabelgap}{3.2pt}
+
+% Reversible binding/unbinding harpoon pair clipped cleanly at node borders (#2 -> #3, color #1)
+% Usage: \labrev[labBlue]{S00}{C1}{a_1}{b_1}  (forward on left of travel, backward on right)
+\newcommand{\labrev}[5][labBlue]{%
+  \path let \p1=(#2.center), \p2=(#3.center), \n1={atan2(\y2-\y1,\x2-\x1)} in
+    coordinate (labrs) at (#2.\n1) coordinate (labre) at (#3.\n1+180)
+    coordinate (labrm) at ($(labrs)!0.5!(labre)$);
+  \draw[revhalf=#1] ($(labrs)!\labharpgap!90:(labre)$) -- ($(labre)!\labharpgap!-90:(labrs)$);
+  \draw[revhalf=#1] ($(labre)!\labharpgap!90:(labrs)$) -- ($(labrs)!\labharpgap!-90:(labre)$);
+  \path let \p1=(labrs), \p2=(labre), \n1={atan2(\y2-\y1,\x2-\x1)} in
+    node[ratelabel, anchor=\n1-90] at ($(labrm)!\lablabelgap!90:(labre)$) {$#4$}
+    node[ratelabel, anchor=\n1+90] at ($(labrm)!\lablabelgap!-90:(labre)$) {$#5$};%
+}
+
+% Irreversible catalytic step clipped cleanly at node borders (#2 -> #3, color #1, label #4)
+% Usage: \labcat[labBlue]{C1}{S10}{c_1}  (label placed on left of travel)
+\newcommand{\labcat}[4][labBlue]{%
+  \path let \p1=(#2.center), \p2=(#3.center), \n1={atan2(\y2-\y1,\x2-\x1)} in
+    coordinate (labcs) at (#2.\n1) coordinate (labce) at (#3.\n1+180);
+  \draw[catarrow=#1] (labcs) -- (labce);
+  \path let \p1=(labcs), \p2=(labce), \n1={atan2(\y2-\y1,\x2-\x1)} in
+    node[catlabel=#1, anchor=\n1-90] at ($($(labcs)!0.5!(labce)$)!\lablabelgap!90:(labce)$) {$#4$};%
+}

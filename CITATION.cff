@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this verification archive, scripts, or certificates, please cite it as below."
+type: software
+title: "Spectral Stability and Nonlinear Stability Certificates for Cyclic Enzymatic Reaction Networks (Software and Verification Archive)"
+authors:
+  - family-names: "Park"
+    given-names: "Chan Ho"
+    email: "chanho@sju.ac.kr"
+    affiliation: "Department of Chemistry, Sejong University"
+    orcid: "https://orcid.org/0009-0008-9127-6243"
+doi: "10.5281/zenodo.24916702"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24916701"
+    description: "Zenodo concept DOI (all versions)"
+repository-code: "https://github.com/chanhopk/cyclic-enzymatic-stability"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-07"
+keywords:
+  - cyclic enzymatic reaction networks
+  - chemical reaction networks
+  - spectral stability
+  - Hopf bifurcation
+  - Lyapunov functions
+  - Bernstein certificates
+  - interval arithmetic
+  - computer-assisted proof
+preferred-citation:
+  type: article
+  title: "Spectral Stability and Nonlinear Stability Certificates for Cyclic Enzymatic Reaction Networks"
+  authors:
+    - family-names: "Park"
+      given-names: "Chan Ho"
+      email: "chanho@sju.ac.kr"
+      affiliation: "Department of Chemistry, Sejong University"
+      orcid: "https://orcid.org/0009-0008-9127-6243"
+  doi: "10.5281/zenodo.24916703"
+  year: 2026
+  month: 12
